@@ -70,6 +70,8 @@ class Horde_Pack
     }
 
     /**
+     *
+     * @todo FRAMEWORK_7_0: Replace __sleep() with __serialize()/__unserialize() (keep reading legacy payloads).
      */
     public function __sleep()
     {
